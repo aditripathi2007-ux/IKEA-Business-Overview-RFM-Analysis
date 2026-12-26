@@ -78,6 +78,7 @@ These metrics help identify different customer segments and understand customer 
 ### 5. Power BI Dashboard
 Developed interactive dashboards to present business performance and customer segmentation insights through visualizations.
 
+
 ## 💡 Key Business Insights
 
 The analysis aims to identify:
@@ -105,6 +106,5 @@ Through this project, I gained practical experience in:
 
 Aspiring Data Analyst
 
----
 
 ⭐ If you find this project interesting, feel free to explore the repository!
